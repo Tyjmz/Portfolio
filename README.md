@@ -9,8 +9,6 @@ A simple, responsive portfolio built with HTML and CSS. It is ready to publish w
 - `areas_of_interest.html` — interests and learning goals
 - `styles.css` — shared layout and responsive styling
 
-The misspelled `areas_of_intrests.html` file redirects to the correctly named interests page so old links continue to work.
-
 ## Publish with GitHub Pages
 
 1. Create a GitHub repository for the portfolio. For a personal site at `https://YOUR-USERNAME.github.io/`, name it `YOUR-USERNAME.github.io`.
