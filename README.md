@@ -1,29 +1,50 @@
 # Tyler James — Portfolio
 
-A responsive portfolio made with HTML and CSS. It is set up for the NRS Projects web server at Cal Poly Humboldt and does not need a build step.
+A responsive portfolio built with HTML and CSS. It is ready to publish with
+GitHub Pages and does not need a build step.
 
-## Pages
+## Pages and shared files
 
 - `index.html` — introduction, background, areas of focus, and featured project
-- `projects.html` — current Omeka S work
-- `interests.html` — interests and learning goals
+- `projects.html` — project descriptions, skills, and links
+- `areas_of_interest.html` — current interests page used by the main navigation
+- `interests.html` — an alternate interests page, not linked from the main navigation
+- `contact.html` — LinkedIn and GitHub profiles, plus the contact form
 - `styles.css` — shared layout and responsive styling
-- `me.jpg` — add your photo with this filename; the home page references it
+- `contact.js` — contact form submission and status messages
 
-All page and stylesheet links use relative paths, so the site works in `public_html` or a subfolder beneath it.
+## Contact form
 
-## Publish on NRS Projects
+The static site uses Formspree to deliver contact-form submissions. Confirm that
+the form at `https://formspree.io/f/xzerjzel` is active and that its recipient
+address is configured in the Formspree dashboard. Do not put recipient
+addresses, passwords, or API keys in the portfolio files.
 
-1. Connect to `nrs-projects-ssh.humboldt.edu` using your NRS Projects username and an SSH/SFTP client. If you are off campus, connect to the Humboldt GlobalProtect VPN first.
-2. In your NRS home directory, create or open `public_html`.
-3. Upload the site files directly into `public_html`, and place your `me.jpg` photo there too, beside `index.html` and `styles.css`. Do not upload the enclosing `Portfolio-main` folder itself.
-4. Visit `https://nrs-projects.humboldt.edu/~YOUR_NRS_USERNAME/`, replacing the placeholder with your NRS Projects username.
+The form submits `name`, `email`, and `message` with a `POST` request. The page
+shows a success message only after Formspree returns a successful response. If
+submission fails, the entered message remains in the form and the page offers
+LinkedIn as an alternative.
 
-If you put the files in `public_html/portfolio/`, the address will end in `/~YOUR_NRS_USERNAME/portfolio/` instead. The server needs the files to be world-readable and each directory in the public path to be world-executable; follow the permissions guidance provided for your NRS account if the site returns a permission error.
+## Publish with GitHub Pages
+
+1. Create a GitHub repository for the portfolio. For a personal site at
+   `https://YOUR-USERNAME.github.io/`, name it `YOUR-USERNAME.github.io`.
+2. Upload the files in this folder to the repository's top level; do not nest
+   them inside another `Portfolio-main` folder.
+3. In the repository, open **Settings → Pages**.
+4. Under **Build and deployment**, select **Deploy from a branch**, choose
+   `main` and `/(root)`, then save.
+5. Wait for GitHub Pages to publish the site. The Pages settings screen will
+   show the published address.
+
+For a project repository with a URL such as
+`https://YOUR-USERNAME.github.io/portfolio/`, the relative page links still
+work.
 
 ## Before sharing
 
-- Confirm the wording, graduation date, job descriptions, and project status are current.
-- Add links to your GitHub profile, project repositories, and a contact method if you want visitors to reach you.
+- Confirm that the wording, graduation date, job descriptions, and project
+  statuses are current.
+- Confirm the LinkedIn link, and configure and test the contact form endpoint.
 - Add screenshots or a demo when a project is ready to share.
-- The site uses Google Fonts when available and falls back to system fonts.
+- Google Fonts are used when available; the site falls back to system fonts.
