@@ -33,6 +33,7 @@
           <p>Omeka projects</p>
           <ul>
             <li><a href="#expressalttext">ExpressAltText</a></li>
+            <li><a href="#omeka-migration">Moving eight sites to Omeka S</a></li>
             <li><a href="#express-exhibit-importer">Express Exhibit Importer</a></li>
             <li><a href="#museum-project">Scientific Instrument Museum</a></li>
             <li><a href="#3d-vertebrates-project">3D Vertebrates</a></li>
@@ -82,6 +83,49 @@
             </div>
           </article>
 
+          <article class="project" id="omeka-migration" aria-labelledby="omeka-migration-title">
+            <h3 id="omeka-migration-title">Moving eight sites to Omeka S</h3>
+            <p class="lede">Cal Poly Humboldt Special Collections had eight sites on Omeka.net that needed a new home in Omeka S. I moved them so they’d still feel like the same sites.</p>
+            <div class="picture"><svg class="page-grid" viewBox="-35 -39 358 190" role="img" aria-label="Eight small website windows in two rows, one for each site." style="background:#1c5540">
+              <defs>
+                <g id="full-site"><path fill="#fff" d="M0 0h60v48H0z"/><path fill="#dcf23c" d="M0 0h60v9H0z"/><path fill="#15171c" d="M6 15h30v4H6z"/><path fill="#a9c2b5" d="M6 24h22v18H6zM33 24h21v3H33zM33 31h21v3H33zM33 38h13v3H33z"/></g>
+              </defs>
+              <use href="#full-site" x="0" y="0"/><use href="#full-site" x="76" y="0"/><use href="#full-site" x="152" y="0"/><use href="#full-site" x="228" y="0"/><use href="#full-site" x="0" y="64"/><use href="#full-site" x="76" y="64"/><use href="#full-site" x="152" y="64"/><use href="#full-site" x="228" y="64"/>
+            </svg></div>
+            <div class="project-text">
+              <div>
+              <h4>How I did it</h4>
+              <ul>
+                <li>Brought the items over with Omeka’s own import module</li>
+                <li>Rebuilt three sites by hand, since they had no exhibits</li>
+                <li>Built <a href="#express-exhibit-importer">a module</a> to help with the sites that had a lot of them</li>
+                <li>Matched the original designs in the CSS editor, using AI to help me read each old site’s source</li>
+                <li>Combed through every site to check it against the original</li>
+              </ul>
+              <p>The goal was for someone redirected from the old address to never feel like they’d landed on a totally different site.</p>
+              <h4>The bug I found</h4>
+              <p>The import module was leaving files behind when an item had more than 50. One rare book had 82, and only 50 came over. I wrote a fix, with help from AI, that brought in all 82 when I tested it. Then I sent it to the Omeka team. It’s waiting for their review.</p>
+              <h4>The sites</h4>
+              <ul>
+                <li><a href="https://www.archivalhumboldt.org/s/crf/page/welcome">Cultural Resources Facility</a></li>
+                <li>HSU Rare Books</li>
+                <li>Humboldt Hindsight is 2020</li>
+                <li>Northwestern California Genocide Project</li>
+                <li>Queer at HSU</li>
+                <li>Researching the Redwoods</li>
+                <li>Strike for Peace Collection</li>
+                <li>The Gasquet Orleans Road</li>
+              </ul>
+              </div>
+              <dl>
+              <div><dt>Built with</dt><dd>Omeka S, CSS</dd></div>
+              <div><dt>Practice in</dt><dd>Data migration, quality checks, open source, AI-assisted development</dd></div>
+              <div><dt>Visit</dt><dd><a href="https://archivalhumboldt.org/">archivalhumboldt.org</a></dd></div>
+              <div><dt>My fix</dt><dd><a href="https://github.com/omeka-s-modules/Omeka2Importer/pull/122">Pull request on GitHub</a></dd></div>
+              </dl>
+            </div>
+          </article>
+
           <article class="project" id="express-exhibit-importer" aria-labelledby="express-exhibit-importer-title">
             <h3 id="express-exhibit-importer-title">Express Exhibit Importer</h3>
             <p class="lede">Moving an exhibit to Omeka S by hand means recreating every page: the text, images, captions, layout and menus. This module reads the original exhibit and builds the pages for you.</p>
@@ -104,18 +148,7 @@
               <h4>How it’s going</h4>
               <p>In a test with a rare books exhibit, it created all 10 pages with their images, galleries and captions. A person still has to check the results.</p>
               <p>I estimate that rebuilding a page by hand takes about 30 minutes. With the module it’s closer to 4, including the review. That doesn’t count the time to build it or set up each site.</p>
-              <h4>Sites I’ve moved to Omeka S</h4>
-              <p>I’ve moved eight sites for <a href="https://archivalhumboldt.org/">Cal Poly Humboldt Special Collections</a>:</p>
-              <ul>
-                <li><a href="https://www.archivalhumboldt.org/s/crf/page/welcome">Cultural Resources Facility</a></li>
-                <li>HSU Rare Books</li>
-                <li>Humboldt Hindsight is 2020</li>
-                <li>Northwestern California Genocide Project</li>
-                <li>Queer at HSU</li>
-                <li>Researching the Redwoods</li>
-                <li>Strike for Peace Collection</li>
-                <li>The Gasquet Orleans Road</li>
-              </ul>
+              <p>I built it for the exhibit-heavy sites in <a href="#omeka-migration">my Omeka S migration</a>.</p>
               </div>
               <dl>
               <div><dt>Status</dt><dd>Work in progress, still experimental</dd></div>

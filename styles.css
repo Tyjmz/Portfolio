@@ -772,6 +772,10 @@ body:has(input:focus, textarea:focus) .kaya-yard {
   margin-top: 8px;
 }
 
+.project-text ul + p {
+  margin-top: 18px;
+}
+
 .project-text ul + h4,
 .project-text p + h4 {
   margin-top: 26px;
