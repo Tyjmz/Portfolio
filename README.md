@@ -5,13 +5,22 @@ GitHub Pages and does not need a build step.
 
 ## Pages and shared files
 
-- `index.html` — introduction, background, areas of focus, and featured project
-- `projects.html` — project descriptions, skills, and links
-- `areas_of_interest.html` — current interests page used by the main navigation
-- `interests.html` — an alternate interests page, not linked from the main navigation
-- `contact.html` — LinkedIn and GitHub profiles, plus the contact form
-- `styles.css` — shared layout and responsive styling
-- `contact.js` — contact form submission and status messages
+- `index.html`: introduction and the four projects
+- `projects.html`: project details, skills, and links
+- `about.html`: background, interests, and tools
+- `contact.html`: contact form, plus LinkedIn and GitHub links
+- `areas_of_interest.html` and `interests.html`: send old links to `about.html`
+- `styles.css`: shared layout and responsive styling
+- `contact.js`: contact form submission and status messages
+- `fonts/`: Schibsted Grotesk, hosted with the site (SIL Open Font License)
+
+The site colors come from `images/tyler-and-dog.jpg`. `images/beach-edge.png`
+and `images/beach-sky.png` are the edges of that photo, stretched so the beach
+fills the homepage. If you replace the photo, remake those two files.
+
+The square grid for ExpressAltText shows the counts in
+`images/ExpressAltTextHomePage.png` (285 images, 40 with empty alt text). Update
+the grid and its label if you replace that screenshot.
 
 ## Contact form
 
@@ -47,4 +56,3 @@ work.
   statuses are current.
 - Confirm the LinkedIn link, and configure and test the contact form endpoint.
 - Add screenshots or a demo when a project is ready to share.
-- Google Fonts are used when available; the site falls back to system fonts.
