@@ -14,6 +14,8 @@ published with GitHub Pages and does not need a build step.
 - `contact.js`: contact form submission and status messages
 - `files/Tyler-James-Resume.pdf`: the résumé people can download. To update it,
   replace the file and keep the same name
+- `sitemap.xml`: the list of pages for search engines. Add new pages here
+- `images/link-preview.jpg`: the card people see when the site is shared as a link
 - `kaya.js`: Kaya the Doberman. She trots along as people scroll, fetches the ball
   and sends up hearts when petted. She is off for visitors who ask for reduced
   motion, and "Hide Kaya" in the footer turns her off
@@ -48,6 +50,13 @@ GitHub Pages is already on for this repository. It publishes the `main` branch
 to `https://tyjmz.github.io/Portfolio/`, so anything merged into `main` goes
 live there within a few minutes. Links between pages are relative, so they work
 under the `/Portfolio/` path.
+
+## Search engines and link previews
+
+Each page has a canonical address and link preview tags in its `<head>`.
+`index.html` also has a structured profile (JSON-LD). If the site moves to a new
+address, update those tags, the profile and `sitemap.xml`. Keep the profile in
+step with the facts shown on the site.
 
 ## Before sharing
 
