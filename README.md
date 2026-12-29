@@ -12,6 +12,8 @@ published with GitHub Pages and does not need a build step.
 - `areas_of_interest.html` and `interests.html`: send old links to `about.html`
 - `styles.css`: shared layout and responsive styling
 - `contact.js`: contact form submission and status messages
+- `files/Tyler-James-Resume.pdf`: the résumé people can download. To update it,
+  replace the file and keep the same name
 - `kaya.js`: Kaya the Doberman. She trots along as people scroll, fetches the ball
   and sends up hearts when petted. She is off for visitors who ask for reduced
   motion, and "Hide Kaya" in the footer turns her off
