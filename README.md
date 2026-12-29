@@ -12,11 +12,15 @@ published with GitHub Pages and does not need a build step.
 - `areas_of_interest.html` and `interests.html`: send old links to `about.html`
 - `styles.css`: shared layout and responsive styling
 - `contact.js`: contact form submission and status messages
+- `kaya.js`: Kaya the Doberman. She trots along as people scroll, fetches the ball
+  and sends up hearts when petted. She is off for visitors who ask for reduced
+  motion, and "Hide Kaya" in the footer turns her off
 - `fonts/`: Gabarito for headings and Atkinson Hyperlegible Next for text, hosted
   with the site (SIL Open Font License)
 
 The green comes from the forest in `images/TylerJames_headshot.jpg`. The dog and
-the tennis ball are inline SVG drawings of the dog in `images/tyler-and-dog.jpg`.
+the tennis ball are SVG drawings of Kaya, who is in
+`images/tyler-and-dog.jpg`.
 
 Project screenshots were taken from the project repositories in December 2026.
 `images/floor-plan.webp` and `images/building-use-survey.webp` use the app's
