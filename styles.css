@@ -393,6 +393,7 @@ figcaption {
 
 dl {
   display: grid;
+  align-content: start;
 }
 
 dl > div {
@@ -489,7 +490,8 @@ dd {
   padding-left: 1.1em;
 }
 
-.project-text ul + h3 {
+.project-text ul + h3,
+.project-text p + h3 {
   margin-top: 28px;
 }
 
