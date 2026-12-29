@@ -1,17 +1,34 @@
 # Tyler James — Portfolio
 
-A responsive portfolio built with HTML and CSS. It is ready to publish with
-GitHub Pages and does not need a build step.
+A responsive portfolio built with HTML, CSS and a little JavaScript. It is
+published with GitHub Pages and does not need a build step.
 
 ## Pages and shared files
 
-- `index.html` — introduction, background, areas of focus, and featured project
-- `projects.html` — project descriptions, skills, and links
-- `areas_of_interest.html` — current interests page used by the main navigation
-- `interests.html` — an alternate interests page, not linked from the main navigation
-- `contact.html` — LinkedIn and GitHub profiles, plus the contact form
-- `styles.css` — shared layout and responsive styling
-- `contact.js` — contact form submission and status messages
+- `index.html`: introduction and the projects
+- `projects.html`: project details, skills, and links
+- `about.html`: background, interests, and tools
+- `contact.html`: contact form, plus LinkedIn and GitHub links
+- `areas_of_interest.html` and `interests.html`: send old links to `about.html`
+- `styles.css`: shared layout and responsive styling
+- `contact.js`: contact form submission and status messages
+- `files/Tyler-James-Resume.pdf`: the résumé people can download. To update it,
+  replace the file and keep the same name
+- `kaya.js`: Kaya the Doberman. She trots along as people scroll, fetches the ball
+  and sends up hearts when petted. She is off for visitors who ask for reduced
+  motion, and "Hide Kaya" in the footer turns her off
+- `fonts/`: Gabarito for headings and Atkinson Hyperlegible Next for text, hosted
+  with the site (SIL Open Font License)
+
+The green comes from the forest in `images/TylerJames_headshot.jpg`. The dog and
+the tennis ball are SVG drawings of Kaya, who is in
+`images/tyler-and-dog.jpg`.
+
+Project screenshots were taken from the project repositories in December 2026.
+`images/floor-plan.webp` and `images/building-use-survey.webp` use the app's
+built-in sample layout, not real survey data. The storm print in
+`images/alt-text-draft.webp` is a public domain image from Smithsonian Open
+Access.
 
 ## Contact form
 
@@ -27,19 +44,10 @@ LinkedIn as an alternative.
 
 ## Publish with GitHub Pages
 
-1. Create a GitHub repository for the portfolio. For a personal site at
-   `https://YOUR-USERNAME.github.io/`, name it `YOUR-USERNAME.github.io`.
-2. Upload the files in this folder to the repository's top level; do not nest
-   them inside another `Portfolio-main` folder.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**, choose
-   `main` and `/(root)`, then save.
-5. Wait for GitHub Pages to publish the site. The Pages settings screen will
-   show the published address.
-
-For a project repository with a URL such as
-`https://YOUR-USERNAME.github.io/portfolio/`, the relative page links still
-work.
+GitHub Pages is already on for this repository. It publishes the `main` branch
+to `https://tyjmz.github.io/Portfolio/`, so anything merged into `main` goes
+live there within a few minutes. Links between pages are relative, so they work
+under the `/Portfolio/` path.
 
 ## Before sharing
 
@@ -47,4 +55,3 @@ work.
   statuses are current.
 - Confirm the LinkedIn link, and configure and test the contact form endpoint.
 - Add screenshots or a demo when a project is ready to share.
-- Google Fonts are used when available; the site falls back to system fonts.
