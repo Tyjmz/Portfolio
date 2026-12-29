@@ -5,7 +5,7 @@ GitHub Pages and does not need a build step.
 
 ## Pages and shared files
 
-- `index.html`: introduction and the four projects
+- `index.html`: introduction and the projects
 - `projects.html`: project details, skills, and links
 - `about.html`: background, interests, and tools
 - `contact.html`: contact form, plus LinkedIn and GitHub links
@@ -18,9 +18,11 @@ The site colors come from `images/tyler-and-dog.jpg`. `images/beach-edge.png`
 and `images/beach-sky.png` are the edges of that photo, stretched so the beach
 fills the homepage. If you replace the photo, remake those two files.
 
-The square grid for ExpressAltText shows the counts in
-`images/ExpressAltTextHomePage.png` (285 images, 40 with empty alt text). Update
-the grid and its label if you replace that screenshot.
+Project screenshots were taken from the project repositories in December 2026.
+`images/floor-plan.webp` and `images/building-use-survey.webp` use the app's
+built-in sample layout, not real survey data. The storm print in
+`images/alt-text-draft.webp` is a public domain image from Smithsonian Open
+Access.
 
 ## Contact form
 

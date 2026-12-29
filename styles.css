@@ -249,6 +249,44 @@ a:hover {
   background: var(--sky);
 }
 
+/* Color fields shared by the homepage tiles and the project pictures */
+.ink {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.sky {
+  background: var(--sky);
+}
+
+.flannel {
+  background: var(--flannel);
+  color: var(--white);
+}
+
+.sand {
+  background: var(--sand);
+}
+
+/* The spider game's own background color */
+.game {
+  background: #20252b;
+  color: var(--white);
+}
+
+.page-grid {
+  width: min(100%, 440px);
+}
+
+.oval {
+  border-radius: 50%;
+}
+
+figcaption {
+  margin-top: 16px;
+  font-size: 1rem;
+}
+
 /* Project tiles on the homepage */
 .work {
   display: grid;
@@ -260,21 +298,15 @@ a:hover {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 40px;
-  grid-column: span 7;
-  min-height: 560px;
+  gap: 36px;
+  grid-column: span 5;
+  min-height: 500px;
   padding: clamp(28px, 4vw, 56px) var(--gutter);
   overflow: hidden;
 }
 
-.tile-analyzer,
-.tile-museum {
-  grid-column: span 5;
-}
-
-.tile-museum,
-.tile-skulls {
-  min-height: 500px;
+.wide {
+  grid-column: span 7;
 }
 
 .tile h2 a {
@@ -298,58 +330,47 @@ a:hover {
 }
 
 .tile-copy p {
-  max-width: 30em;
+  max-width: 32em;
   margin-top: 0.7em;
 }
 
-.tile-alt {
-  background: var(--ink);
-  color: var(--white);
+.tile > img {
+  width: 100%;
 }
 
-.tile-analyzer {
-  background: var(--sky);
-}
-
-.tile-museum {
-  background: var(--flannel);
-  color: var(--white);
-}
-
-.tile-skulls {
-  background: var(--sand);
-}
-
-.alt-grid {
-  width: min(100%, 440px);
-}
-
-.tile-alt figcaption {
-  margin-top: 14px;
-  font-size: 1rem;
-}
-
-.tile.tile-analyzer {
-  padding-bottom: 0;
-}
-
-.tile.tile-analyzer > img {
-  width: 128%;
+/* Large enough to read, running off the right edge */
+.tile > .draft {
+  width: 138%;
   max-width: none;
 }
 
-.tile-analyzer > img {
-  border-radius: 6px 6px 0 0;
+/* Pictures that run off the bottom and right edges of their tile */
+.tile.bleed {
+  padding-right: 0;
+  padding-bottom: 0;
 }
 
-.tile-museum > img {
-  width: min(100%, 572px);
-  margin-inline: auto;
-  border-radius: 50%;
+.bleed .tile-copy {
+  padding-right: var(--gutter);
 }
 
-.tile-skulls > img {
-  width: 100%;
+.bleed > img {
+  height: clamp(220px, 24vw, 380px);
+  object-fit: cover;
+  object-position: left top;
+}
+
+.tile.game {
+  padding-left: 0;
+}
+
+.game .tile-copy {
+  padding-left: var(--gutter);
+}
+
+.game > img {
+  image-rendering: pixelated;
+  object-position: center bottom;
 }
 
 /* Shared two-column section */
@@ -397,42 +418,57 @@ dd {
   margin-top: 16px;
 }
 
+.project-art .page-grid {
+  width: clamp(250px, 38vw, 560px);
+}
+
+.jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  margin-top: 28px;
+}
+
+.jump a {
+  padding-block: 6px;
+}
+
 .project-art {
   display: grid;
+  grid-template-rows: minmax(0, 1fr);
   place-items: center;
-  height: clamp(280px, 38vw, 500px);
-  padding: 32px var(--gutter);
+  height: clamp(280px, 38vw, 540px);
+  padding: 40px var(--gutter);
   overflow: hidden;
 }
 
-.project-art.tile-alt figure {
-  display: flex;
-  align-items: end;
-  justify-content: center;
-  gap: 8px 32px;
+.project-art > img {
+  max-height: 100%;
+  object-fit: contain;
 }
 
-.project-art .alt-grid {
-  flex: none;
-  width: clamp(230px, 34vw, 480px);
-}
-
-.project-art.tile-alt figcaption {
-  max-width: 15em;
-  margin-top: 0;
-}
-
-.project-art.tile-analyzer {
+/* Tall screenshots start at the top and run off the bottom edge */
+#chozen-dojo .project-art,
+#bridge-to-smiles .project-art {
   align-items: start;
   padding-bottom: 0;
 }
 
-.project-art.tile-analyzer > img {
-  width: min(100%, 846px);
+#chozen-dojo .project-art > img,
+#bridge-to-smiles .project-art > img {
+  width: min(100%, 1040px);
+  max-height: none;
 }
 
-.project-art.tile-skulls > img {
-  width: min(100%, 1000px);
+#spider-game .project-art {
+  padding: 0;
+}
+
+#spider-game .project-art > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
 }
 
 .project-text {
@@ -632,12 +668,18 @@ details img {
     padding: 32px var(--gutter) 44px;
   }
 
-  .tile,
-  .tile-analyzer,
-  .tile-museum,
-  .tile-skulls {
+  .tile {
     grid-column: 1 / -1;
     min-height: 0;
+  }
+
+  .tile > .draft {
+    width: 190%;
+  }
+
+  .bleed > img {
+    height: auto;
+    max-height: 60vw;
   }
 
   .split,
@@ -661,23 +703,13 @@ details img {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .project-art.tile-alt {
+  .project-art {
     height: auto;
+    min-height: 200px;
   }
 
-  .project-art.tile-alt figure {
-    flex-direction: column;
-    align-items: start;
-    gap: 14px;
-  }
-
-  .project-art.tile-alt figcaption {
-    max-width: none;
-  }
-
-  .project-art:not(.tile-alt) {
+  #spider-game .project-art > img {
     height: auto;
-    min-height: 220px;
   }
 }
 

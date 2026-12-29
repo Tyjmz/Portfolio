@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Projects by Tyler James: ExpressAltText, Building Use Analyzer, the Scientific Instrument Museum and 3D Vertebrates.">
+    <meta name="description" content="Projects by Tyler James: Omeka S modules, a library survey app, a spider game in Godot, websites and digital collections.">
     <meta name="theme-color" content="#feb03c">
     <title>Projects by Tyler James</title>
     <link rel="preload" href="fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -23,81 +23,205 @@
     <main id="main">
       <section class="page-top wrap">
         <h1>Projects</h1>
-        <p class="lede">Two I’m building now, and two library collections I’ve worked on at Cal Poly Humboldt.</p>
+        <p class="lede">Tools for libraries, two websites, two museum collections and a game about a spider.</p>
+        <nav class="jump" aria-label="Projects on this page">
+          <a href="#expressalttext">ExpressAltText</a>
+          <a href="#building-use-analyzer-project">Building Use Analyzer</a>
+          <a href="#express-exhibit-importer">Express Exhibit Importer</a>
+          <a href="#spider-game">Spider game</a>
+          <a href="#chozen-dojo">Chozen Dojo</a>
+          <a href="#bridge-to-smiles">Bridge to Smiles</a>
+          <a href="#museum-project">Scientific Instrument Museum</a>
+          <a href="#3d-vertebrates-project">3D Vertebrates</a>
+        </nav>
       </section>
 
       <article class="project" id="expressalttext" aria-labelledby="expressalttext-title">
-        <div class="project-art tile-alt">
-          <figure>
-            <svg class="alt-grid" viewBox="0 0 190 150" role="img" aria-label="A grid of 285 squares, one for each image. 245 are filled in and 40 are empty outlines, which are the images with no alt text.">
-              <defs>
-                <pattern id="proj-full" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="8" height="8" fill="#cdb6b3"/></pattern>
-                <pattern id="proj-empty" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="1.6" y="1.6" width="6.8" height="6.8" fill="none" stroke="#feb03c" stroke-width="1.2"/></pattern>
-              </defs>
-              <path fill="url(#proj-full)" d="M0 0h190v120h-20v10H0z"/>
-              <path fill="url(#proj-empty)" d="M170 120h20v30H0v-20h170z"/>
-            </svg>
-            <figcaption>Counts from the dashboard: 285 images, 245 with alt text, 40 without.</figcaption>
-          </figure>
+        <div class="project-art ink">
+          <img src="images/alt-text-draft.webp" width="1553" height="394" alt="An AI draft waiting for review beside a storm print, with choices to approve, send back, discard or decide later. The draft reads: Huge storm cloud with lightning above farmers racing home on a loaded hay wagon.">
         </div>
         <div class="project-text wrap">
           <div>
             <h2 id="expressalttext-title">ExpressAltText</h2>
-            <p class="lede">Changing the alt text on even a handful of images in Omeka S got slow fast. So I started building a quicker way to do it.</p>
+            <p class="lede">In Omeka S, changing the alt text on one image can take five or six links. I got tired of that, so I built a module that puts every image on one page. AI can now write the first drafts, too.</p>
           </div>
           <div>
-            <h3>What it’s designed to do</h3>
+            <h3>What it does</h3>
             <ul>
-              <li>Show every image description on one dashboard</li>
-              <li>Save changes to many items at once</li>
-              <li>Track which descriptions a person has reviewed</li>
-              <li>Check how the alt text shows up in the public page</li>
+              <li>Finds the images with no alt text</li>
+              <li>Drafts descriptions with AI, and pauses when a usage limit is reached</li>
+              <li>Lets a person approve, edit or send back every draft before it goes live</li>
+              <li>Saves changes to many images at once</li>
             </ul>
+            <h3>How it’s going</h3>
+            <p>In the first test on a real collection, one person reviewed 10 drafts in under two minutes. So far 60 images there have approved alt text.</p>
             <details>
-              <summary>See the dashboard</summary>
-              <img src="images/ExpressAltTextHomePage.png" width="1464" height="1119" loading="lazy" alt="ExpressAltText dashboard: 285 total images, 40 with empty alt text, 245 with alt text, 6 reviewed, and an editor for each image below.">
+              <summary>See the review page</summary>
+              <img src="images/alt-text-review.webp" width="1600" height="1905" loading="lazy" alt="Review page with three AI drafts. Two are marked Approve, and one is marked Send back with the note: Mention the dog in the foreground.">
             </details>
           </div>
           <dl>
-            <div><dt>Status</dt><dd>In development, open source</dd></div>
-            <div><dt>Built with</dt><dd>PHP, Omeka S</dd></div>
-            <div><dt>Practice in</dt><dd>Accessibility testing, requirements, debugging, AI-assisted development</dd></div>
+            <div><dt>Status</dt><dd>In development, free and open source</dd></div>
+            <div><dt>Built with</dt><dd>PHP, JavaScript, Omeka S, Gemini</dd></div>
+            <div><dt>Practice in</dt><dd>Accessibility, working with AI services, testing, AI-assisted development</dd></div>
             <div><dt>Code</dt><dd><a href="https://github.com/Tyjmz/ExpressAltText">ExpressAltText on GitHub</a></dd></div>
           </dl>
         </div>
       </article>
 
       <article class="project" id="building-use-analyzer-project" aria-labelledby="building-use-analyzer-project-title">
-        <div class="project-art tile-analyzer">
-          <img src="images/analyzer-welcome.webp" width="846" height="524" alt="Building Use Analyzer welcome screen, with a form to enter your name and start a survey.">
+        <div class="project-art sky">
+          <img src="images/floor-plan.webp" width="968" height="666" loading="lazy" alt="Library floor plan in the app, with 92 pieces of furniture marked on it.">
         </div>
         <div class="project-text wrap">
           <div>
             <h2 id="building-use-analyzer-project-title">Building Use Analyzer</h2>
-            <p class="lede">A teammate and I are building an app to track how people use furniture and space across the library, so decisions about layout can start from what really happens.</p>
+            <p class="lede">I’m on a team building an app that tracks how people use furniture and space in the Cal Poly Humboldt Library, so layout decisions can start from what really happens.</p>
           </div>
           <div>
-            <h3>What the prototype does</h3>
+            <h3>What it does</h3>
             <ul>
-              <li>Seat-by-seat surveys on interactive floor plans</li>
-              <li>A layout editor with a reusable furniture catalog</li>
-              <li>Survey analytics</li>
+              <li>Seat-by-seat surveys on a map of each floor</li>
+              <li>A layout editor for furniture, areas and power outlets</li>
+              <li>Analysis that compares surveys, including whether people sit near outlets</li>
+              <li>Shared data, with Google sign-in and separate admin and surveyor roles</li>
             </ul>
             <h3>What’s next</h3>
-            <p>Secure sign-in, shared data, floor plans measured to scale, and support for other schools and institutions.</p>
+            <p>Right now it’s only for the Humboldt library. We plan to keep going into spring 2027 so other people can use it for their own buildings.</p>
+            <details>
+              <summary>See a survey</summary>
+              <img src="images/building-use-survey.webp" width="1530" height="968" loading="lazy" alt="A new survey open on Floor 1, with 92 pieces of furniture and 0 of 382 seats observed so far.">
+            </details>
           </div>
           <dl>
-            <div><dt>Status</dt><dd>Working prototype, in development</dd></div>
-            <div><dt>Built with</dt><dd>Ionic React, TypeScript, interactive SVG, browser storage</dd></div>
-            <div><dt>Practice in</dt><dd>Data modeling and versioning, UI iteration, feature prioritization, AI-assisted development</dd></div>
-            <div><dt>Team</dt><dd>Two people</dd></div>
+            <div><dt>Status</dt><dd>In development through spring 2027</dd></div>
+            <div><dt>Built with</dt><dd>Ionic React, TypeScript, Supabase</dd></div>
+            <div><dt>Practice in</dt><dd>Data modeling, access control, interactive maps, AI-assisted development</dd></div>
+            <div><dt>Team</dt><dd>Four people</dd></div>
+            <div><dt>Code</dt><dd><a href="https://github.com/Tyjmz/BuildingUseApp">Building Use Analyzer on GitHub</a></dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project" id="express-exhibit-importer" aria-labelledby="express-exhibit-importer-title">
+        <div class="project-art flannel">
+          <figure>
+            <svg class="page-grid" viewBox="0 0 290 142" role="img" aria-label="Ten small web pages in two rows.">
+              <defs>
+                <g id="proj-page"><path fill="#fff" d="M0 0h50v66H0z"/><path fill="#1a1614" d="M6 7h26v4H6z"/><path fill="#feb03c" d="M6 16h38v20H6z"/><path fill="#cdb6b3" d="M6 42h38v3H6zM6 49h38v3H6zM6 56h24v3H6z"/></g>
+              </defs>
+              <use href="#proj-page" x="0" y="0"/><use href="#proj-page" x="60" y="0"/><use href="#proj-page" x="120" y="0"/><use href="#proj-page" x="180" y="0"/><use href="#proj-page" x="240" y="0"/><use href="#proj-page" x="0" y="76"/><use href="#proj-page" x="60" y="76"/><use href="#proj-page" x="120" y="76"/><use href="#proj-page" x="180" y="76"/><use href="#proj-page" x="240" y="76"/>
+            </svg>
+            <figcaption>One test exhibit: all 10 pages came across.</figcaption>
+          </figure>
+        </div>
+        <div class="project-text wrap">
+          <div>
+            <h2 id="express-exhibit-importer-title">Express Exhibit Importer</h2>
+            <p class="lede">Moving an exhibit to Omeka S by hand means recreating every page: the text, images, captions, layout and menus. This module reads the original exhibit and builds the pages for you.</p>
+          </div>
+          <div>
+            <h3>What it does</h3>
+            <ul>
+              <li>Finds the exhibits and pages on an Omeka.net site</li>
+              <li>Shows a preview and flags problems before it creates anything</li>
+              <li>Matches images, PDFs and audio to files already in the new site</li>
+              <li>Keeps captions, galleries, maps and page order</li>
+              <li>Creates up to 12 private pages at a time, ready for a person to check</li>
+            </ul>
+            <h3>How it’s going</h3>
+            <p>In a test with a rare books exhibit, it created all 10 pages with their images, galleries and captions. A person still has to check the results.</p>
+          </div>
+          <dl>
+            <div><dt>Status</dt><dd>Work in progress, still experimental</dd></div>
+            <div><dt>Built with</dt><dd>PHP, Omeka S</dd></div>
+            <div><dt>Practice in</dt><dd>Data migration, security checks, automated testing</dd></div>
+            <div><dt>Code</dt><dd><a href="https://github.com/Tyjmz/ExpressExhibitImporter">ExpressExhibitImporter on GitHub</a></dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project" id="spider-game" aria-labelledby="spider-game-title">
+        <div class="project-art game">
+          <img src="images/spider-game.webp" width="860" height="420" loading="lazy" alt="The test room: a small spider pushes a crate across the floor under two platforms and a ball.">
+        </div>
+        <div class="project-text wrap">
+          <div>
+            <h2 id="spider-game-title">Spider game</h2>
+            <p class="lede">I wanted to try something completely different, so I’m making a 2D survival game where you play as a spider. It’s an early prototype, and the art is all placeholder blocks.</p>
+          </div>
+          <div>
+            <h3>What works now</h3>
+            <ul>
+              <li>Crawling on floors, walls and ceilings, and around corners</li>
+              <li>Letting go, falling and grabbing on again</li>
+              <li>Pushing boxes and balls of different weights</li>
+            </ul>
+            <h3>What’s next</h3>
+            <p>Silk. The plan is to let you build webs and bridges that hold real weight, and break when you ask too much of them.</p>
+          </div>
+          <dl>
+            <div><dt>Status</dt><dd>Early prototype</dd></div>
+            <div><dt>Built with</dt><dd>Godot, GDScript</dd></div>
+            <div><dt>Practice in</dt><dd>Game physics, movement, automated testing</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project" id="chozen-dojo" aria-labelledby="chozen-dojo-title">
+        <div class="project-art sky">
+          <img src="images/chozen-krav-maga.webp" width="1600" height="1000" loading="lazy" alt="The Krav Maga page of the new design, with a photo of a class training over a large blue heading.">
+        </div>
+        <div class="project-text wrap">
+          <div>
+            <h2 id="chozen-dojo-title">Chozen Dojo</h2>
+            <p class="lede">A new website design for Chozen Martial Arts Academy, a karate school in La Verne, California.</p>
+          </div>
+          <div>
+            <h3>What’s in it</h3>
+            <ul>
+              <li>Pages for kids karate, Jiu Jitsu and Krav Maga</li>
+              <li>A class picker that shows times from the weekly schedule</li>
+              <li>An opening animation where a kick turns into the school’s logo</li>
+            </ul>
+          </div>
+          <dl>
+            <div><dt>Status</dt><dd>Design, not live yet</dd></div>
+            <div><dt>Built with</dt><dd>HTML, CSS, JavaScript</dd></div>
+            <div><dt>Practice in</dt><dd>Web design, animation, AI-assisted development</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="project" id="bridge-to-smiles" aria-labelledby="bridge-to-smiles-title">
+        <div class="project-art ink">
+          <img src="images/bridge-to-smiles.webp" width="1600" height="880" loading="lazy" alt="The Bridge to Smiles homepage, headed Bridging the Gap to Healthier Smiles, with a photo of a child at the dentist.">
+        </div>
+        <div class="project-text wrap">
+          <div>
+            <h2 id="bridge-to-smiles-title">Bridge to Smiles</h2>
+            <p class="lede">Finding affordable dental care is confusing. Bridge to Smiles helps children and families work out where to go, and I helped build its website.</p>
+          </div>
+          <div>
+            <h3>What’s in it</h3>
+            <ul>
+              <li>A one-page site that works on phones and computers</li>
+              <li>Clear paths for families, dental offices, donors and volunteers</li>
+              <li>A contact form that changes with the kind of question</li>
+            </ul>
+          </div>
+          <dl>
+            <div><dt>Role</dt><dd>Developer</dd></div>
+            <div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Formspree</dd></div>
+            <div><dt>Practice in</dt><dd>Responsive design, accessible forms</dd></div>
+            <div><dt>Visit</dt><dd><a href="https://bridgetosmiles.org">bridgetosmiles.org</a></dd></div>
           </dl>
         </div>
       </article>
 
       <article class="project" id="museum-project" aria-labelledby="museum-project-title">
-        <div class="project-art tile-museum">
-          <img src="images/instruments.webp" width="572" height="262" loading="lazy" alt="Old catalog engraving of three scientific instruments on iron stands, from the museum homepage.">
+        <div class="project-art flannel">
+          <img class="oval" src="images/instruments.webp" width="572" height="262" loading="lazy" alt="Old catalog engraving of three scientific instruments on iron stands, from the museum homepage.">
         </div>
         <div class="project-text wrap">
           <div>
@@ -126,7 +250,7 @@
       </article>
 
       <article class="project" id="3d-vertebrates-project" aria-labelledby="3d-vertebrates-project-title">
-        <div class="project-art tile-skulls">
+        <div class="project-art sand">
           <img src="images/skulls.webp" width="1000" height="320" loading="lazy" alt="Two skulls from the collection: a collared peccary and a pronghorn.">
         </div>
         <div class="project-text wrap">

@@ -35,41 +35,71 @@
       </section>
 
       <section class="work" aria-label="Projects">
-        <article class="tile tile-alt">
+        <article class="tile wide ink">
           <div class="tile-copy">
             <h2><a href="projects.html#expressalttext">ExpressAltText</a></h2>
-            <p>Fixing alt text in Omeka S took too many steps, so I’m building a module that puts it all on one screen.</p>
+            <p>Fixing alt text in Omeka S took too many steps. My module puts every image on one page, and AI can write the first drafts. A person approves each one.</p>
+          </div>
+          <img class="draft" src="images/alt-text-draft.webp" width="1553" height="394" loading="lazy" alt="An AI draft waiting for review beside a storm print. It reads: Huge storm cloud with lightning above farmers racing home on a loaded hay wagon.">
+        </article>
+
+        <article class="tile sky">
+          <div class="tile-copy">
+            <h2><a href="projects.html#building-use-analyzer-project">Building Use Analyzer</a></h2>
+            <p>Which chairs do people really sit in? A survey app for finding out how the library gets used.</p>
+          </div>
+          <img src="images/floor-plan.webp" width="968" height="666" loading="lazy" alt="Library floor plan with tables and seats marked on it.">
+        </article>
+
+        <article class="tile flannel">
+          <div class="tile-copy">
+            <h2><a href="projects.html#express-exhibit-importer">Express Exhibit Importer</a></h2>
+            <p>Moves whole exhibits into Omeka S, so nobody has to rebuild them page by page.</p>
           </div>
           <figure>
-            <svg class="alt-grid" viewBox="0 0 190 150" role="img" aria-label="A grid of 285 squares, one for each image. 245 are filled in and 40 are empty outlines, which are the images with no alt text.">
+            <svg class="page-grid" viewBox="0 0 290 142" role="img" aria-label="Ten small web pages in two rows.">
               <defs>
-                <pattern id="home-full" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="8" height="8" fill="#cdb6b3"/></pattern>
-                <pattern id="home-empty" width="10" height="10" patternUnits="userSpaceOnUse"><rect x="1.6" y="1.6" width="6.8" height="6.8" fill="none" stroke="#feb03c" stroke-width="1.2"/></pattern>
+                <g id="home-page"><path fill="#fff" d="M0 0h50v66H0z"/><path fill="#1a1614" d="M6 7h26v4H6z"/><path fill="#feb03c" d="M6 16h38v20H6z"/><path fill="#cdb6b3" d="M6 42h38v3H6zM6 49h38v3H6zM6 56h24v3H6z"/></g>
               </defs>
-              <path fill="url(#home-full)" d="M0 0h190v120h-20v10H0z"/>
-              <path fill="url(#home-empty)" d="M170 120h20v30H0v-20h170z"/>
+              <use href="#home-page" x="0" y="0"/><use href="#home-page" x="60" y="0"/><use href="#home-page" x="120" y="0"/><use href="#home-page" x="180" y="0"/><use href="#home-page" x="240" y="0"/><use href="#home-page" x="0" y="76"/><use href="#home-page" x="60" y="76"/><use href="#home-page" x="120" y="76"/><use href="#home-page" x="180" y="76"/><use href="#home-page" x="240" y="76"/>
             </svg>
-            <figcaption>285 images on the dashboard. 40 had no alt text.</figcaption>
+            <figcaption>One test exhibit: all 10 pages came across.</figcaption>
           </figure>
         </article>
 
-        <article class="tile tile-analyzer">
+        <article class="tile wide game bleed">
           <div class="tile-copy">
-            <h2><a href="projects.html#building-use-analyzer-project">Building Use Analyzer</a></h2>
-            <p>Which chairs do people really sit in? A survey app for finding out how a library gets used.</p>
+            <h2><a href="projects.html#spider-game">Spider game</a></h2>
+            <p>You’re a spider. You can walk on the ceiling. I’m building it in Godot.</p>
           </div>
-          <img src="images/analyzer-welcome.webp" width="846" height="524" loading="lazy" alt="The app’s welcome screen, with a short form to start a survey.">
+          <img src="images/spider-game.webp" width="860" height="420" loading="lazy" alt="The prototype: a small spider pushes a crate across the floor under two platforms.">
         </article>
 
-        <article class="tile tile-museum">
+        <article class="tile wide sky bleed">
+          <div class="tile-copy">
+            <h2><a href="projects.html#chozen-dojo">Chozen Dojo</a></h2>
+            <p>A new website design for a martial arts school in La Verne, California.</p>
+          </div>
+          <img src="images/chozen-krav-maga.webp" width="1600" height="1000" loading="lazy" alt="The Krav Maga page, with a photo of a class training over a large blue heading.">
+        </article>
+
+        <article class="tile ink bleed">
+          <div class="tile-copy">
+            <h2><a href="projects.html#bridge-to-smiles">Bridge to Smiles</a></h2>
+            <p>A site that helps families find dental care they can afford.</p>
+          </div>
+          <img src="images/bridge-to-smiles.webp" width="1600" height="880" loading="lazy" alt="The Bridge to Smiles homepage, headed Bridging the Gap to Healthier Smiles.">
+        </article>
+
+        <article class="tile flannel">
           <div class="tile-copy">
             <h2><a href="projects.html#museum-project">Scientific Instrument Museum</a></h2>
             <p>The internship that got me into library work.</p>
           </div>
-          <img src="images/instruments.webp" width="572" height="262" loading="lazy" alt="Old catalog engraving of three scientific instruments on iron stands.">
+          <img class="oval" src="images/instruments.webp" width="572" height="262" loading="lazy" alt="Old catalog engraving of three scientific instruments on iron stands.">
         </article>
 
-        <article class="tile tile-skulls">
+        <article class="tile wide sand">
           <div class="tile-copy">
             <h2><a href="projects.html#3d-vertebrates-project">3D Vertebrates</a></h2>
             <p>Animal skulls you can turn around in your browser. I work on the site and write the guides for students who upload the models.</p>
